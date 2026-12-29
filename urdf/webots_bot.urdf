@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<robot name="webots_bot">
+  <webots>
+    <device reference="ds_left" type="DistanceSensor">
+      <ros><topicName>/left_sensor</topicName><alwaysOn>true</alwaysOn></ros>
+    </device>
+    <device reference="ds_right" type="DistanceSensor">
+      <ros><topicName>/right_sensor</topicName><alwaysOn>true</alwaysOn></ros>
+    </device>
+    <plugin type="p09_webots_robot.webots_driver.WebotsDriver"/>
+  </webots>
+</robot>
